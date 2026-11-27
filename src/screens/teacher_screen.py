@@ -92,6 +92,8 @@ def teacher_dashboard():
     footer_dashboard()
 
 def teacher_tab_take_attendance():
+    results = []
+    attendance_to_log = []
     teacher_id = st.session_state.teacher_data['teacher_id']
     st.header('Take AI Attendance')
 
@@ -312,7 +314,7 @@ def teacher_screen_login():
     st.space()
 
 
-    teacher_username = st.text_input("Enter username", placeholder='ArchanaMehra')
+    teacher_username = st.text_input("Enter username", placeholder='ananyaroy')
 
     teacher_pass = st.text_input("Enter password", type='password', placeholder="Enter password")
 
@@ -370,9 +372,9 @@ def teacher_screen_register():
     st.space()
 
     
-    teacher_username = st.text_input("Enter username", placeholder='ArchanaMehra')
+    teacher_username = st.text_input("Enter username", placeholder='ananyaroy')
 
-    teacher_name = st.text_input("Enter name", placeholder='Archana Mehra')
+    teacher_name = st.text_input("Enter name", placeholder='Ananya Roy')
 
     teacher_pass = st.text_input("Enter password", type='password', placeholder="Enter password")
 
